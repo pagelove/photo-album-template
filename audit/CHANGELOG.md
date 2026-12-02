@@ -156,3 +156,33 @@ Hosted review found natural wrapping could strand a single action. Group count/s
 
 ## DEMO-LAYOUT-RESULT — 2026-11-06T18:09:22.925Z — Codex
 Plan DEMO-LAYOUT-PLAN completed. Short controls remain intact, whole groups reflow, narrow figures/labels have readable space. Files and hashes: audit/layout-review-20261106.json. Hosted layout/screenshots verified; existing affected tests and community source checks pass. Existing records unchanged. No domain or persistence changes. Root review records publisher CRM projection correction, exact receipts and viewport limitations.
+
+## CONSUMER-A11Y-20261201-PLAN — 2026-12-01T22:55:00.256Z — Codex
+
+User request: fix accessibility findings in seven consumer apps, rerun affected tests and update the excluded verification inventory/report. Scope: exact previously tested local variants; no deployment, records migration, release or external submission. Preserve existing unstaged/staged changes and historical failure evidence. Fix Photo Album visible-label/native-name relationships, Community status grouping semantics and ATS muted text/list rendering. Extend the design-system shared paint resolver to native href-bearing pl-button anchors using the same measured paint contract, with active-link, bad-contrast and unsupported-paint negative regressions; never waive incomplete findings. Verify seven apps in three engines at six widths with raw/review scans, keyboard and normal/hover/pressed/focus checks, affected Node/source tests and actual screenshot inspection. Rebuild/retest the changed design-system scan policy. Native/device/AT/live scope remains explicit. Delivery-process applicability: P02-P05, E01-E03, R01-R04, D02-D03; hosted privacy/writes, releases and offline/game outcomes are not changed.
+App: photos. Verification pending.
+
+- CONSUMER-A11Y-20261201-RESULT (2026-12-01T23:16:06.944Z), Actor: Codex. Visible-label/name fixes in site/index.html and site/library-app.mjs. Seven-app final task/layout rerun passes 663 records across three engines and six widths, with 21 accepted shared scans; targeted rerun passes 84 checks and 45 scans, including 120 link-state measurements. Zero final violations/unresolved findings. Relevant source/unit checks pass; screenshot review records the specific inspected subset. Earlier failed harness/paint results remain historical. Domain records, staged patches and HEAD preserved. Local source only; no deployment or live/device/AT certification.
+
+## CONSUMER-PUBLISH-20261201-PLAN — 2026-12-02T00:12:25.955Z — Codex
+
+User explicitly requests commit/push/merge of all remaining consumer-app fixes once tests and CI pass. Publish the reviewed existing undo/reorder/reload changes in Portfolio, Blog, Business and Links, and the Photo Album, ATS and Community accessibility fixes. Preserve every prior audit entry and source record; no live deployment, schema/data migration, dependency-wide upgrade or redesign. Add bounded source/unit and affected-browser CI to the six repositories that currently lack workflows; preserve Community existing CI and add the same focused acceptance job. Pin shared WCAG/paint helpers to published pagelove/design-system 63aa695a52e38243fe07cb26b48d0ee6e7f95b5a; do not replace the apps approved runtime palettes. Use actual UI/export assertions for settings placement, exact undo/order and single-confirmation reload; test accessible names, directory grouping, solid contrast, keyboard and responsive states. Run local checks, require all final-head hosted checks before each merge, verify tested/published tree equality, and record post-merge status. Keep original failures, raw evidence and explicit device/AT/live scope. Applicability: P02-P06, L01-L03 for four shared clients, E01-E03/E05-E06, R01-R05, D02-D03; native-host privacy/writes, deployment and immutable distribution replacement are outside this Git publication.
+App: photos; target pagelove/photo-album-template; base 3ee9e5e4169c7d8ee981a1b89bd8c9b61059aec9. Local source, staged and working diffs captured before publication changes. Verification pending.
+
+
+## CONSUMER-PUBLISH-20261201-LOCAL-RESULT — 2026-12-02T00:26:24.147Z — Codex
+
+Plan: CONSUMER-PUBLISH-20261201-PLAN. User authorizes commit/push/merge after tests and CI pass. Publish the previously reviewed app repair with source/unit and three-engine browser acceptance; runtime palettes, domain records, permissions and deployed sites are unchanged. Five dependency-based templates now have validator lockfiles for reproducible npm ci; exact declared dependencies are unchanged. Added the pinned, loopback-only acceptance runner/workflow and README instructions; preserved Community's existing workflow.
+
+Verification for photos: 42 task/layout check records, 12 accepted strict accessibility scans and 12 native-link state measurements; Chromium/Firefox/WebKit, six widths, zero failures. Applicable source/unit checks pass; 53 Node tests pass. Browser evidence hashes cover served sources; writes are refused, source hashes remain unchanged. Original seven-app repair evidence remains separately dated. Screenshots require recorded review and are not pixel baselines or full WCAG certification. CI and merge remain pending at this commit; exact final-head results and publication identities will be recorded in the ignored verification inventory/report.
+
+Failed setup attempts preserved locally: npm ci without existing lockfiles (resolved by locked validator installation), nonexistent sort selector (resolved through the accessible Sort by control), hidden export disclosure (resolved by opening the actual disclosure). No assertions or incomplete-finding rules were waived.
+
+Changed-file SHA256 (audit excluded from self-hash):
+- `README.md`: `6c95112c67c6d9ae42f1390b9c06af9a3d5259f48c06dc0eeeddb39f201508f8`
+- `.github/workflows/consumer-acceptance.yml`: `1eb48e032cc01c75983044b6b72ad8405ab49d0e2a5861c5306ab8b4e515d690`
+- `scripts/check-consumer-browser.mjs`: `723e27d3a568ea74931e77f1154a2214c6b8db925b702cb87642d90db793ae18`
+- `site/index.html`: `7e35367fd32bba4b446ab264ec2dbe7359cc98530e6092bd923e2492942b5c5a`
+- `site/library-app.mjs`: `a3cd572ecb5bd6aaf8bc09d10cad6d21113db43a863a9190b26d7c4c1c7609f5`
+- `.gitignore`: `f5b1755b9ab036b244016f3823896edd9b27eba0151e61b63467edfa92ef8049`
+- `package-lock.json`: `305ce1104b8439bea9276ba236250f8119f0e644f42fb21948bbf7fe9ccd45e4`
